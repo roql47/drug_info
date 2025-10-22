@@ -1,0 +1,301 @@
+조제일자 약품코드 약품명 성분명 투약량 함량 횟수 일수 성분코드 
+ 20251019 640001361 이노엔5%포도당주사액_(2.5g/50mL) dextrose(5%) 1 50mL/백 6 1 142706BIJ 
+  640001371 이노엔5%포도당주사액_(5g/100mL) dextrose(5%) 1 100mL/백 4 1 142708BIJ 
+  641106160 베르쿠보정2.5밀리그램(베리시구앗(미분화))_(2.5mg/1정) vericiguat(micronized) 1 1정 1 1 704002ATB 
+  641600390 다이아벡스정500밀리그램(메트포르민염산염)_(0.5g/1정) metformin hydrochloride 1 1정 2 1 191502ATB 
+  641601960 엘도스캡슐(에르도스테인)_(0.3g/1캡슐) erdosteine 1 1캡슐 2 1 153101ACH 
+  641607630 펙수클루정40밀리그램(펙수프라잔염산염)_(40mg/1정) fexuprazan hydrochloride 1 1정 1 1 704701ATB 
+  641700560 보나링에이정(디멘히드리네이트)_(50mg/1정) dimenhydrinate 1 1정 3 1 145901ATB 
+  642401621 펜브렉스주500mg(암피실린나트륨)_(0.5g/1병) ampicillin sodium 4 1병 6 1 108603BIJ 
+  643306090 딜라트렌정3.125mg(카르베딜롤)_(3.125mg/1정) carvedilol 0.5 1정 1 1 125005ATB 
+  643503993 훼로맥스액(폴리말토오스수산화제이철착염)_(0.357g/5mL/포) ferric hydroxide polymaltose complex (as Fe III) 1 5mL/포 1 1 158631ALQ 
+  644700130 기넥신에프정(은행엽엑스)_(40mg/1정) ginkgo biloba leaf ext. 1 1정 3 1 165303ATB 
+  644904350 프리페넴주500밀리그램(수출명:CHOONGWAEPREPENEMINJ.500mg)_(1병) cilastatin sodium (as cilastatin)포함 복합제(2성분) 0.8 1병 4 1 329400BIJ 
+  645600400 대화와르파린나트륨정5밀리그람(수출명:COUFARIN)_(5mg/1정) warfarin sodium 0.25 1정 1 1 249105ATB 
+  647802340 트레스탄캡슐_(1캡슐) cyanocobalamin포함 복합제(4성분) 1 1캡슐 2 1 D46500ACH 
+  652100200 라식스정(푸로세미드)_(40mg/1정) furosemide 1 1정 2 1 163801ATB 
+  652101250 코다론정(아미오다론염산염)_(0.2g/1정) amiodarone hydrochloride 1 1정 1 1 107401ATB 
+  652105050 테넬리아정20밀리그램(테네리글립틴브롬화수소산염수화물)_(31mg/1정) teneligliptin hydrobromide hydrate(as teneligliptin)  0.5 1정 2 1 627301ATB 
+  653602720 엔트레스토필름코팅정50밀리그램(사쿠비트릴·발사르탄나트륨염수화물)_(56.551mg/1정) sacubitril/valsartan sodium hydrate (as sacubitril/valsartan) 0.5 1정 2 1 651403ATB 
+  657801900 쿠파린정2밀리그램(와파린나트륨)_(2mg/1정) warfarin sodium 0.5 1정 1 1 249103ATB 
+  669800160 구주스피로닥톤정(스피로노락톤)_(25mg/1정) spironolactone 0.5 1정 1 1 231101ATB 
+  669800160 구주스피로닥톤정(스피로노락톤)_(25mg/1정) spironolactone 1 1정 1 1 231101ATB 
+  671805622 코대원포르테시럽_(20mL) ammonium chloride포함 복합제(4성분) 1 20mL/포 2 1 532500ASY 
+  694003970 포시다파정10밀리그램(다파글리플로진프로판디올수화물)_(12.3mg/1정) dapagliflozin propanediol hydrate (as dapagliflozin) 1 1정 1 1 527302ATB 
+ 20251018 640001361 이노엔5%포도당주사액_(2.5g/50mL) dextrose(5%) 1 50mL/백 6 1 142706BIJ 
+  640001371 이노엔5%포도당주사액_(5g/100mL) dextrose(5%) 1 100mL/백 4 1 142708BIJ 
+  641106160 베르쿠보정2.5밀리그램(베리시구앗(미분화))_(2.5mg/1정) vericiguat(micronized) 1 1정 1 1 704002ATB 
+  641600390 다이아벡스정500밀리그램(메트포르민염산염)_(0.5g/1정) metformin hydrochloride 1 1정 2 1 191502ATB 
+  641601960 엘도스캡슐(에르도스테인)_(0.3g/1캡슐) erdosteine 1 1캡슐 2 1 153101ACH 
+  641607630 펙수클루정40밀리그램(펙수프라잔염산염)_(40mg/1정) fexuprazan hydrochloride 1 1정 1 1 704701ATB 
+  641700560 보나링에이정(디멘히드리네이트)_(50mg/1정) dimenhydrinate 1 1정 3 1 145901ATB 
+  642401621 펜브렉스주500mg(암피실린나트륨)_(0.5g/1병) ampicillin sodium 4 1병 6 1 108603BIJ 
+  643306090 딜라트렌정3.125mg(카르베딜롤)_(3.125mg/1정) carvedilol 0.5 1정 1 1 125005ATB 
+  643503993 훼로맥스액(폴리말토오스수산화제이철착염)_(0.357g/5mL/포) ferric hydroxide polymaltose complex (as Fe III) 1 5mL/포 1 1 158631ALQ 
+  644700130 기넥신에프정(은행엽엑스)_(40mg/1정) ginkgo biloba leaf ext. 1 1정 3 1 165303ATB 
+  644904350 프리페넴주500밀리그램(수출명:CHOONGWAEPREPENEMINJ.500mg)_(1병) cilastatin sodium (as cilastatin)포함 복합제(2성분) 0.8 1병 4 1 329400BIJ 
+  645600400 대화와르파린나트륨정5밀리그람(수출명:COUFARIN)_(5mg/1정) warfarin sodium 0.25 1정 1 1 249105ATB 
+  647802340 트레스탄캡슐_(1캡슐) cyanocobalamin포함 복합제(4성분) 1 1캡슐 2 1 D46500ACH 
+  652100200 라식스정(푸로세미드)_(40mg/1정) furosemide 1 1정 2 1 163801ATB 
+  652101250 코다론정(아미오다론염산염)_(0.2g/1정) amiodarone hydrochloride 1 1정 1 1 107401ATB 
+  652105050 테넬리아정20밀리그램(테네리글립틴브롬화수소산염수화물)_(31mg/1정) teneligliptin hydrobromide hydrate(as teneligliptin)  0.5 1정 2 1 627301ATB 
+  653602720 엔트레스토필름코팅정50밀리그램(사쿠비트릴·발사르탄나트륨염수화물)_(56.551mg/1정) sacubitril/valsartan sodium hydrate (as sacubitril/valsartan) 0.5 1정 2 1 651403ATB 
+  657801900 쿠파린정2밀리그램(와파린나트륨)_(2mg/1정) warfarin sodium 0.5 1정 1 1 249103ATB 
+  669800160 구주스피로닥톤정(스피로노락톤)_(25mg/1정) spironolactone 0.5 1정 1 1 231101ATB 
+  669800160 구주스피로닥톤정(스피로노락톤)_(25mg/1정) spironolactone 1 1정 1 1 231101ATB 
+  671805622 코대원포르테시럽_(20mL) ammonium chloride포함 복합제(4성분) 1 20mL/포 2 1 532500ASY 
+  694003970 포시다파정10밀리그램(다파글리플로진프로판디올수화물)_(12.3mg/1정) dapagliflozin propanediol hydrate (as dapagliflozin) 1 1정 1 1 527302ATB 
+ 20251017 652100200 라식스정(푸로세미드)_(40mg/1정) furosemide 1 1정 1 1 163801ATB 
+  652100211 라식스주사(푸로세미드)_(20mg/2mL) furosemide 1 2mL/앰플 1 1 163830BIJ 
+ 20251016 645905140 케이콘틴서방정(염화칼륨)_(0.6g/1정) potassium chloride 2 1정 1 1 215801ATR 
+ 20251015 645905140 케이콘틴서방정(염화칼륨)_(0.6g/1정) potassium chloride 2 1정 1 1 215801ATR 
+  645905140 케이콘틴서방정(염화칼륨)_(0.6g/1정) potassium chloride 2 1정 2 1 215801ATR 
+ 20251014 640001361 이노엔5%포도당주사액_(2.5g/50mL) dextrose(5%) 1 50mL/백 2 1 142706BIJ 
+  640001361 이노엔5%포도당주사액_(2.5g/50mL) dextrose(5%) 1 50mL/백 6 1 142706BIJ 
+  641106160 베르쿠보정2.5밀리그램(베리시구앗(미분화))_(2.5mg/1정) vericiguat(micronized) 1 1정 1 1 704002ATB 
+  641600390 다이아벡스정500밀리그램(메트포르민염산염)_(0.5g/1정) metformin hydrochloride 1 1정 2 1 191502ATB 
+  641601960 엘도스캡슐(에르도스테인)_(0.3g/1캡슐) erdosteine 1 1캡슐 2 1 153101ACH 
+  641607630 펙수클루정40밀리그램(펙수프라잔염산염)_(40mg/1정) fexuprazan hydrochloride 1 1정 1 1 704701ATB 
+  641700560 보나링에이정(디멘히드리네이트)_(50mg/1정) dimenhydrinate 1 1정 3 1 145901ATB 
+  641901371 보령세프트리악손주2그램(세프트리악손나트륨수화물)_(2g/1병) ceftriaxone sodium hydrate 1 1병 2 1 128803BIJ 
+  642401621 펜브렉스주500mg(암피실린나트륨)_(0.5g/1병) ampicillin sodium 4 1병 6 1 108603BIJ 
+  643306090 딜라트렌정3.125mg(카르베딜롤)_(3.125mg/1정) carvedilol 0.5 1정 1 1 125005ATB 
+  643503993 훼로맥스액(폴리말토오스수산화제이철착염)_(0.357g/5mL/포) ferric hydroxide polymaltose complex (as Fe III) 1 5mL/포 1 1 158631ALQ 
+  644700130 기넥신에프정(은행엽엑스)_(40mg/1정) ginkgo biloba leaf ext. 1 1정 3 1 165303ATB 
+  645600400 대화와르파린나트륨정5밀리그람(수출명:COUFARIN)_(5mg/1정) warfarin sodium 0.25 1정 1 1 249105ATB 
+  647802340 트레스탄캡슐_(1캡슐) cyanocobalamin포함 복합제(4성분) 1 1캡슐 2 1 D46500ACH 
+  652100200 라식스정(푸로세미드)_(40mg/1정) furosemide 0.5 1정 1 1 163801ATB 
+  652100200 라식스정(푸로세미드)_(40mg/1정) furosemide 1 1정 1 1 163801ATB 
+  652101250 코다론정(아미오다론염산염)_(0.2g/1정) amiodarone hydrochloride 1 1정 1 1 107401ATB 
+  652105050 테넬리아정20밀리그램(테네리글립틴브롬화수소산염수화물)_(31mg/1정) teneligliptin hydrobromide hydrate(as teneligliptin)  0.5 1정 2 1 627301ATB 
+  653602720 엔트레스토필름코팅정50밀리그램(사쿠비트릴·발사르탄나트륨염수화물)_(56.551mg/1정) sacubitril/valsartan sodium hydrate (as sacubitril/valsartan) 0.5 1정 2 1 651403ATB 
+  657801900 쿠파린정2밀리그램(와파린나트륨)_(2mg/1정) warfarin sodium 0.5 1정 1 1 249103ATB 
+  669800160 구주스피로닥톤정(스피로노락톤)_(25mg/1정) spironolactone 1 1정 1 1 231101ATB 
+  671805622 코대원포르테시럽_(20mL) ammonium chloride포함 복합제(4성분) 1 20mL/포 2 1 532500ASY 
+  694003970 포시다파정10밀리그램(다파글리플로진프로판디올수화물)_(12.3mg/1정) dapagliflozin propanediol hydrate (as dapagliflozin) 1 1정 1 1 527302ATB 
+ 20251013 670303921 디클로메드액0.074%(디클로페낙)_(0.148g/200mL) diclofenac 1 200mL/병 1 1 143202CLQ 
+ 20251012 640001071 이노엔0.9%생리식염주사액_(0.9g/100mL) sodium chloride(0.9%) 1 100mL/백 1 1 228711BIJ 
+ 20251006 641607630 펙수클루정40밀리그램(펙수프라잔염산염)_(40mg/1정) fexuprazan hydrochloride 1 1정 1 1 704701ATB 
+ 20251005 652100200 라식스정(푸로세미드)_(40mg/1정) furosemide 1 1정 1 1 163801ATB 
+  652100200 라식스정(푸로세미드)_(40mg/1정) furosemide 1.5 1정 1 1 163801ATB 
+ 20251004 652100200 라식스정(푸로세미드)_(40mg/1정) furosemide 1 1정 1 1 163801ATB 
+  652100200 라식스정(푸로세미드)_(40mg/1정) furosemide 1.5 1정 1 1 163801ATB 
+ 20251001 645905140 케이콘틴서방정(염화칼륨)_(0.6g/1정) potassium chloride 2 1정 1 1 215801ATR 
+  645905140 케이콘틴서방정(염화칼륨)_(0.6g/1정) potassium chloride 2 1정 2 1 215801ATR 
+ 20250930 641900460 리노에바스텔캡슐_(1캡슐) ebastine포함 복합제(2성분) 1 1캡슐 2 1 260100ACR 
+ 20250929 645600400 대화와르파린나트륨정5밀리그람(수출명:COUFARIN)_(5mg/1정) warfarin sodium 0.5 1정 1 1 249105ATB 
+ 20250928 652100211 라식스주사(푸로세미드)_(20mg/2mL) furosemide 2 2mL/앰플 1 1 163830BIJ 
+  652100211 라식스주사(푸로세미드)_(20mg/2mL) furosemide 3 2mL/앰플 1 1 163830BIJ 
+ 20250927 651600300 뮤테란캡슐200밀리그램(아세틸시스테인)_(0.2g/1캡슐) acetylcysteine 3 1캡슐 2 1 101804ACH 
+  669800160 구주스피로닥톤정(스피로노락톤)_(25mg/1정) spironolactone 2 1정 1 1 231101ATB 
+ 20250926 670303921 디클로메드액0.074%(디클로페낙)_(0.148g/200mL) diclofenac 1 200mL/병 1 1 143202CLQ 
+ 20250925 640001371 이노엔5%포도당주사액_(5g/100mL) dextrose(5%) 1 100mL/백 1 1 142708BIJ 
+  644300481 도부란주(염산도부타민)_(0.2803g/5mL) dobutamine hydrochloride (as dobutamine) 1.2 5mL/앰플 1 1 148230BIJ 
+ 20250924 640001361 이노엔5%포도당주사액_(2.5g/50mL) dextrose(5%) 1 50mL/백 2 1 142706BIJ 
+  640001361 이노엔5%포도당주사액_(2.5g/50mL) dextrose(5%) 1 50mL/백 6 1 142706BIJ 
+  641901371 보령세프트리악손주2그램(세프트리악손나트륨수화물)_(2g/1병) ceftriaxone sodium hydrate 1 1병 2 1 128803BIJ 
+  642401621 펜브렉스주500mg(암피실린나트륨)_(0.5g/1병) ampicillin sodium 4 1병 6 1 108603BIJ 
+ 20250922 645600400 대화와르파린나트륨정5밀리그람(수출명:COUFARIN)_(5mg/1정) warfarin sodium 0.5 1정 1 1 249105ATB 
+ 20250921 643503993 훼로맥스액(폴리말토오스수산화제이철착염)_(0.357g/5mL/포) ferric hydroxide polymaltose complex (as Fe III) 1 5mL/포 1 1 158631ALQ 
+ 20250920 643503993 훼로맥스액(폴리말토오스수산화제이철착염)_(0.357g/5mL/포) ferric hydroxide polymaltose complex (as Fe III) 1 5mL/포 1 1 158631ALQ 
+ 20250919 643503993 훼로맥스액(폴리말토오스수산화제이철착염)_(0.357g/5mL/포) ferric hydroxide polymaltose complex (as Fe III) 1 5mL/포 1 1 158631ALQ 
+  659901030 펜타듀르패취12ug/h(펜타닐)_(5㎠/1매) fentanyl 1 1매 1 1 158209CPC 
+ 20250917 653602720 엔트레스토필름코팅정50밀리그램(사쿠비트릴·발사르탄나트륨염수화물)_(56.551mg/1정) sacubitril/valsartan sodium hydrate (as sacubitril/valsartan) 0.5 1정 1 1 651403ATB 
+  653602720 엔트레스토필름코팅정50밀리그램(사쿠비트릴·발사르탄나트륨염수화물)_(56.551mg/1정) sacubitril/valsartan sodium hydrate (as sacubitril/valsartan) 0.5 1정 2 1 651403ATB 
+ 20250916 642204291 헥사메딘액0.12%(클로르헥시딘글루콘산염액)_(0.6mL/100mL) chlorhexidine gluconate solution 1 100mL/병 1 1 131331CLQ 
+  657801900 쿠파린정2밀리그램(와파린나트륨)_(2mg/1정) warfarin sodium 0.5 1정 1 1 249103ATB 
+ 20250915 657801900 쿠파린정2밀리그램(와파린나트륨)_(2mg/1정) warfarin sodium 0.5 1정 1 1 249103ATB 
+ 20250914 657801900 쿠파린정2밀리그램(와파린나트륨)_(2mg/1정) warfarin sodium 0.5 1정 1 1 249103ATB 
+ 20250913 645905140 케이콘틴서방정(염화칼륨)_(0.6g/1정) potassium chloride 1 1정 1 1 215801ATR 
+  657801900 쿠파린정2밀리그램(와파린나트륨)_(2mg/1정) warfarin sodium 0.5 1정 1 1 249103ATB 
+ 20250912 645905140 케이콘틴서방정(염화칼륨)_(0.6g/1정) potassium chloride 1 1정 1 1 215801ATR 
+ 20250911 644305170 한국유나이티드산화마그네슘정250mg_(0.25mg/1정) magnesium oxide 1 1정 1 1 187501ATB 
+  644913501 듀락칸이지시럽(락툴로오즈농축액)_(20.1g/15mL) lactulose concentrated solution (as lactulose) 1 15mL/포 1 1 180830ASY 
+ 20250910 642100160 다이크로짇정(히드로클로로티아지드)_(25mg/1정) hydrochlorothiazide 0.5 1정 1 1 170801ATB 
+ 20250908 640001071 이노엔0.9%생리식염주사액_(0.9g/100mL) sodium chloride(0.9%) 1 100mL/백 1 1 228711BIJ 
+  657200570 엠.브이.에취주(바이알)_(5mL) ascorbic acid포함 복합제(9성분) 1 5mL/병 1 1 316900BIJ 
+ 20250907 640001071 이노엔0.9%생리식염주사액_(0.9g/100mL) sodium chloride(0.9%) 1 100mL/백 1 1 228711BIJ 
+  644904253 포스텐주(인산이수소칼륨)_(2.722g/20mL/앰플(PP)) potassium phosphate monobasic 1 20mL/앰플(PP) 1 1 216030BIJ 
+ 20250906 640001061 이노엔0.9%생리식염주사액_(0.45g/50mL) sodium chloride(0.9%) 1 50mL/백 1 1 228710BIJ 
+  640001071 이노엔0.9%생리식염주사액_(0.9g/100mL) sodium chloride(0.9%) 0.9 100mL/백 1 1 228711BIJ 
+  645100383 대한글루콘산칼슘주_(2g/20mL/앰플(PP)) calcium gluconate 1 20mL/앰플(PP) 1 1 122202BIJ 
+  645100863 대한염화칼륨-40(포타시움크로라이드주)_(3g/20mL/앰플(PP)) potassium chloride 0.5 20mL/앰플(PP) 1 1 215803BIJ 
+ 20250905 640001061 이노엔0.9%생리식염주사액_(0.45g/50mL) sodium chloride(0.9%) 1 50mL/백 1 1 228710BIJ 
+  645100383 대한글루콘산칼슘주_(2g/20mL/앰플(PP)) calcium gluconate 1 20mL/앰플(PP) 1 1 122202BIJ 
+ 20250904 640001061 이노엔0.9%생리식염주사액_(0.45g/50mL) sodium chloride(0.9%) 1 50mL/백 1 1 228710BIJ 
+  645100383 대한글루콘산칼슘주_(2g/20mL/앰플(PP)) calcium gluconate 1 20mL/앰플(PP) 1 1 122202BIJ 
+ 20250903 641600390 다이아벡스정500밀리그램(메트포르민염산염)_(0.5g/1정) metformin hydrochloride 1 1정 1 1 191502ATB 
+  652105050 테넬리아정20밀리그램(테네리글립틴브롬화수소산염수화물)_(31mg/1정) teneligliptin hydrobromide hydrate(as teneligliptin)  0.5 1정 1 1 627301ATB 
+  694003970 포시다파정10밀리그램(다파글리플로진프로판디올수화물)_(12.3mg/1정) dapagliflozin propanediol hydrate (as dapagliflozin) 1 1정 1 1 527302ATB 
+ 20250902 640001361 이노엔5%포도당주사액_(2.5g/50mL) dextrose(5%) 1 50mL/백 1 1 142706BIJ 
+  640001371 이노엔5%포도당주사액_(5g/100mL) dextrose(5%) 0.98 100mL/백 1 1 142708BIJ 
+  644902101 중외3%염화칼슘주사액_(0.6g/20mL) calcium chloride(3%) 1 20mL/앰플 1 1 122001BIJ 
+  645100383 대한글루콘산칼슘주_(2g/20mL/앰플(PP)) calcium gluconate 1 20mL/앰플(PP) 1 1 122202BIJ 
+  645302371 한림바소프레신주사액(수출명1:페트레신주사액,수출명2:헤모프레신주사액)_(20unit/1mL) vasopressin 2 1mL/앰플 1 1 247330BIJ 
+  654400071 노보래피드주100단위/밀리리터(인슐린아스파트)_(1000unit/10mL) insulin aspart 1 10mL/병 1 1 441331BIJ 
+  670603751 휴온스탄산수소나트륨주사액(8.4%)(수출명 : SOLCARBIT Injection)_(1.68g/20mL) sodium bicarbonate 2 20mL/앰플 1 1 228502BIJ 
+ 20250901 644902101 중외3%염화칼슘주사액_(0.6g/20mL) calcium chloride(3%) 1 20mL/앰플 1 1 122001BIJ 
+  654400071 노보래피드주100단위/밀리리터(인슐린아스파트)_(1000unit/10mL) insulin aspart 1 10mL/병 1 1 441331BIJ 
+  670603751 휴온스탄산수소나트륨주사액(8.4%)(수출명 : SOLCARBIT Injection)_(1.68g/20mL) sodium bicarbonate 2 20mL/앰플 1 1 228502BIJ 
+ 20250831 640001061 이노엔0.9%생리식염주사액_(0.45g/50mL) sodium chloride(0.9%) 1 50mL/백 2 1 228710BIJ 
+  640001061 이노엔0.9%생리식염주사액_(0.45g/50mL) sodium chloride(0.9%) 1 50mL/백 6 1 228710BIJ 
+  641901371 보령세프트리악손주2그램(세프트리악손나트륨수화물)_(2g/1병) ceftriaxone sodium hydrate 1 1병 2 1 128803BIJ 
+  642204291 헥사메딘액0.12%(클로르헥시딘글루콘산염액)_(0.6mL/100mL) chlorhexidine gluconate solution 1 100mL/병 1 1 131331CLQ 
+  642401621 펜브렉스주500mg(암피실린나트륨)_(0.5g/1병) ampicillin sodium 4 1병 6 1 108603BIJ 
+  643308800 리보트릴정(클로나제팜)_(0.5mg/1정) clonazepam 1 1정 1 1 136401ATB 
+  643903710 가벨린정25밀리그램(프레가발린)_(25mg/1정) pregabalin 1 1정 2 1 480405ATB 
+  652104900 한독바클로펜정10밀리그램_(10mg/1정) baclofen 1 1정 3 1 113501ATB 
+  652105050 테넬리아정20밀리그램(테네리글립틴브롬화수소산염수화물)_(31mg/1정) teneligliptin hydrobromide hydrate(as teneligliptin)  1 1정 1 1 627301ATB 
+  671704521 에스와이무피로신나잘연고(무피로신칼슘)_(0.1075g/5g) mupirocin calcium(as mupirocin) 1 5g/개 1 1 680503COM 
+ 20250830 644702220 트라스트패취(피록시캄)(수출명:미포톱)_(6.8X5.2㎠/1매) piroxicam 1 1매 1 1 214005CPC 
+ 20250829 643308800 리보트릴정(클로나제팜)_(0.5mg/1정) clonazepam 1 1정 1 1 136401ATB 
+  643903710 가벨린정25밀리그램(프레가발린)_(25mg/1정) pregabalin 1 1정 1 1 480405ATB 
+  643903710 가벨린정25밀리그램(프레가발린)_(25mg/1정) pregabalin 1 1정 2 1 480405ATB 
+  652104900 한독바클로펜정10밀리그램_(10mg/1정) baclofen 1 1정 1 1 113501ATB 
+  652104900 한독바클로펜정10밀리그램_(10mg/1정) baclofen 1 1정 3 1 113501ATB 
+  652105050 테넬리아정20밀리그램(테네리글립틴브롬화수소산염수화물)_(31mg/1정) teneligliptin hydrobromide hydrate(as teneligliptin)  1 1정 1 1 627301ATB 
+  680900180 릭시아나정30밀리그램(에독사반토실산염수화물)_(40.41mg/1정) edoxaban tosylate hydrate (as edoxaban) 1 1정 1 1 643602ATB 
+ 20250828 651600261 뮤테란주사(수출명: Ateran)(아세틸시스테인)_(0.3g/3mL) acetylcysteine 1 3mL/앰플 1 1 101831BIJ 
+ 20250824 648506591 파세타주(프로파세타몰염산염)_(1g/1병) propacetamol hydrochloride 2 1병 1 1 219401BIJ 
+  665507471 유니페라탐주4.5그램(피페라실린나트륨·타조박탐나트륨)_(1병) piperacillin sodium포함 복합제(2성분) 1 1병 1 1 329600BIJ 
+  678900231 중외엔에스주사액(염화나트륨)_(9g/1000mL) sodium chloride(0.9%) 1 1000mL/백 1 1 228714BIJ 
+  678900701 중외엔에스주사액(염화나트륨)_(0.9g/100mL/백) sodium chloride(0.9%) 2 100mL/백 1 1 228711BIJ 
+ 20250822 642102282 코푸시럽_(20mL) ammonium chloride포함 복합제(4성분) 1 20mL/포 3 3 532500ASY 
+  644300460 덱스핀정(덱시부프로펜)_(0.3g/1정) dexibuprofen 1 1정 3 3 142301ATB 
+  648100450 레바미드정(레바미피드)_(0.1g/1정) rebamipide 1 1정 3 3 222901ATB 
+  648101050 세파클린서방정(세파클러수화물)(수출명:FaclerinSRTab.)_(0.375g/1정) cefaclor hydrate 1 1정 2 3 125204ATR 
+  648103980 베포리진정10밀리그램(베포타스틴베실산염)_(10mg/1정) bepotastine besilate 1 1정 2 3 453902ATB 
+ 20250820 644300460 덱스핀정(덱시부프로펜)_(0.3g/1정) dexibuprofen 1 1정 3 3 142301ATB 
+  648100450 레바미드정(레바미피드)_(0.1g/1정) rebamipide 1 1정 3 3 222901ATB 
+  694002950 스토큐정10밀리그램(라푸티딘)_(10mg/1정) lafutidine 1 1정 2 3 489302ATB 
+ 20250811 073100240 조코정20밀리그램(심바스타틴)_(20mg/1정) simvastatin 1 1정 2 21 227801ATB 
+  641600390 다이아벡스정500밀리그램(메트포르민염산염)_(0.5g/1정) metformin hydrochloride 1 1정 2 21 191502ATB 
+  643308800 리보트릴정(클로나제팜)_(0.5mg/1정) clonazepam 0.5 1정 2 21 136401ATB 
+  643903710 가벨린정25밀리그램(프레가발린)_(25mg/1정) pregabalin 1 1정 2 21 480405ATB 
+  652104900 한독바클로펜정10밀리그램_(10mg/1정) baclofen 0.5 1정 2 21 113501ATB 
+  652105050 테넬리아정20밀리그램(테네리글립틴브롬화수소산염수화물)_(31mg/1정) teneligliptin hydrobromide hydrate(as teneligliptin)  0.5 1정 2 21 627301ATB 
+  694003970 포시다파정10밀리그램(다파글리플로진프로판디올수화물)_(12.3mg/1정) dapagliflozin propanediol hydrate (as dapagliflozin) 1 1정 2 21 527302ATB 
+ 20250805 052300041 프롤리아프리필드시린지(데노수맙)_(60mg/1mL) denosumab 1 1mL/관 1 1 629001BIJ 
+ 20250731 073100240 조코정20밀리그램(심바스타틴)_(20mg/1정) simvastatin 1 1정 2 10 227801ATB 
+  641600390 다이아벡스정500밀리그램(메트포르민염산염)_(0.5g/1정) metformin hydrochloride 1 1정 2 10 191502ATB 
+  643308800 리보트릴정(클로나제팜)_(0.5mg/1정) clonazepam 0.5 1정 2 10 136401ATB 
+  643903710 가벨린정25밀리그램(프레가발린)_(25mg/1정) pregabalin 1 1정 2 10 480405ATB 
+  652104900 한독바클로펜정10밀리그램_(10mg/1정) baclofen 0.5 1정 2 10 113501ATB 
+  652105050 테넬리아정20밀리그램(테네리글립틴브롬화수소산염수화물)_(31mg/1정) teneligliptin hydrobromide hydrate(as teneligliptin)  0.5 1정 2 10 627301ATB 
+  680900180 릭시아나정30밀리그램(에독사반토실산염수화물)_(40.41mg/1정) edoxaban tosylate hydrate (as edoxaban) 1 1정 1 30 643602ATB 
+  694003970 포시다파정10밀리그램(다파글리플로진프로판디올수화물)_(12.3mg/1정) dapagliflozin propanediol hydrate (as dapagliflozin) 1 1정 2 10 527302ATB 
+ 20250713 073100240 조코정20밀리그램(심바스타틴)_(20mg/1정) simvastatin 1 1정 1 1 227801ATB 
+  640001071 이노엔0.9%생리식염주사액_(0.9g/100mL) sodium chloride(0.9%) 1 100mL/백 6 1 228711BIJ 
+  641600390 다이아벡스정500밀리그램(메트포르민염산염)_(0.5g/1정) metformin hydrochloride 1 1정 2 1 191502ATB 
+  641607630 펙수클루정40밀리그램(펙수프라잔염산염)_(40mg/1정) fexuprazan hydrochloride 1 1정 1 1 704701ATB 
+  642401621 펜브렉스주500mg(암피실린나트륨)_(0.5g/1병) ampicillin sodium 4 1병 6 1 108603BIJ 
+  643308800 리보트릴정(클로나제팜)_(0.5mg/1정) clonazepam 0.5 1정 1 1 136401ATB 
+  643903710 가벨린정25밀리그램(프레가발린)_(25mg/1정) pregabalin 1 1정 2 1 480405ATB 
+  644100481 에스로반연고(무피로신)_(0.2g/10g) mupirocin 1 10g/개 1 1 197631COM 
+  652100200 라식스정(푸로세미드)_(40mg/1정) furosemide 0.5 1정 1 1 163801ATB 
+  652104900 한독바클로펜정10밀리그램_(10mg/1정) baclofen 0.5 1정 1 1 113501ATB 
+  652105050 테넬리아정20밀리그램(테네리글립틴브롬화수소산염수화물)_(31mg/1정) teneligliptin hydrobromide hydrate(as teneligliptin)  0.5 1정 2 1 627301ATB 
+  669800160 구주스피로닥톤정(스피로노락톤)_(25mg/1정) spironolactone 1 1정 1 1 231101ATB 
+  672900250 트리손키트2그람주_(세프트리악손나트륨수화물, 2g/1키트) ceftriaxone sodium hydrate 1 1키트 2 1 128807BIJ 
+  680900180 릭시아나정30밀리그램(에독사반토실산염수화물)_(40.41mg/1정) edoxaban tosylate hydrate (as edoxaban) 1 1정 1 1 643602ATB 
+  694003970 포시다파정10밀리그램(다파글리플로진프로판디올수화물)_(12.3mg/1정) dapagliflozin propanediol hydrate (as dapagliflozin) 1 1정 1 1 527302ATB 
+ 20250712 073100240 조코정20밀리그램(심바스타틴)_(20mg/1정) simvastatin 1 1정 1 1 227801ATB 
+  640001071 이노엔0.9%생리식염주사액_(0.9g/100mL) sodium chloride(0.9%) 1 100mL/백 6 1 228711BIJ 
+  641600390 다이아벡스정500밀리그램(메트포르민염산염)_(0.5g/1정) metformin hydrochloride 1 1정 2 1 191502ATB 
+  641607630 펙수클루정40밀리그램(펙수프라잔염산염)_(40mg/1정) fexuprazan hydrochloride 1 1정 1 1 704701ATB 
+  642401621 펜브렉스주500mg(암피실린나트륨)_(0.5g/1병) ampicillin sodium 4 1병 6 1 108603BIJ 
+  643308800 리보트릴정(클로나제팜)_(0.5mg/1정) clonazepam 0.5 1정 1 1 136401ATB 
+  643903710 가벨린정25밀리그램(프레가발린)_(25mg/1정) pregabalin 1 1정 2 1 480405ATB 
+  644100481 에스로반연고(무피로신)_(0.2g/10g) mupirocin 1 10g/개 1 1 197631COM 
+  652100200 라식스정(푸로세미드)_(40mg/1정) furosemide 0.5 1정 1 1 163801ATB 
+  652104900 한독바클로펜정10밀리그램_(10mg/1정) baclofen 0.5 1정 1 1 113501ATB 
+  652105050 테넬리아정20밀리그램(테네리글립틴브롬화수소산염수화물)_(31mg/1정) teneligliptin hydrobromide hydrate(as teneligliptin)  0.5 1정 2 1 627301ATB 
+  669800160 구주스피로닥톤정(스피로노락톤)_(25mg/1정) spironolactone 1 1정 1 1 231101ATB 
+  672900250 트리손키트2그람주_(세프트리악손나트륨수화물, 2g/1키트) ceftriaxone sodium hydrate 1 1키트 2 1 128807BIJ 
+  680900180 릭시아나정30밀리그램(에독사반토실산염수화물)_(40.41mg/1정) edoxaban tosylate hydrate (as edoxaban) 1 1정 1 1 643602ATB 
+  694003970 포시다파정10밀리그램(다파글리플로진프로판디올수화물)_(12.3mg/1정) dapagliflozin propanediol hydrate (as dapagliflozin) 1 1정 1 1 527302ATB 
+ 20250710 652100200 라식스정(푸로세미드)_(40mg/1정) furosemide 1 1정 1 1 163801ATB 
+  669800160 구주스피로닥톤정(스피로노락톤)_(25mg/1정) spironolactone 1 1정 1 1 231101ATB 
+ 20250709 652100200 라식스정(푸로세미드)_(40mg/1정) furosemide 1 1정 1 1 163801ATB 
+  669800160 구주스피로닥톤정(스피로노락톤)_(25mg/1정) spironolactone 1 1정 1 1 231101ATB 
+ 20250707 652100200 라식스정(푸로세미드)_(40mg/1정) furosemide 0.5 1정 2 1 163801ATB 
+  669800160 구주스피로닥톤정(스피로노락톤)_(25mg/1정) spironolactone 1 1정 2 1 231101ATB 
+ 20250706 073100240 조코정20밀리그램(심바스타틴)_(20mg/1정) simvastatin 1 1정 1 1 227801ATB 
+  640001071 이노엔0.9%생리식염주사액_(0.9g/100mL) sodium chloride(0.9%) 1 100mL/백 6 1 228711BIJ 
+  641600390 다이아벡스정500밀리그램(메트포르민염산염)_(0.5g/1정) metformin hydrochloride 1 1정 2 1 191502ATB 
+  641607630 펙수클루정40밀리그램(펙수프라잔염산염)_(40mg/1정) fexuprazan hydrochloride 1 1정 1 1 704701ATB 
+  642202290 파자임-95밀리그람이중정 pancreatin (장용부)포함 복합제(3성분) 1 1정 2 1 275000ATB 
+  642401621 펜브렉스주500mg(암피실린나트륨)_(0.5g/1병) ampicillin sodium 4 1병 6 1 108603BIJ 
+  643308800 리보트릴정(클로나제팜)_(0.5mg/1정) clonazepam 0.5 1정 1 1 136401ATB 
+  643903710 가벨린정25밀리그램(프레가발린)_(25mg/1정) pregabalin 1 1정 2 1 480405ATB 
+  644100481 에스로반연고(무피로신)_(0.2g/10g) mupirocin 1 10g/개 1 1 197631COM 
+  652104900 한독바클로펜정10밀리그램_(10mg/1정) baclofen 0.5 1정 1 1 113501ATB 
+  652105050 테넬리아정20밀리그램(테네리글립틴브롬화수소산염수화물)_(31mg/1정) teneligliptin hydrobromide hydrate(as teneligliptin)  0.5 1정 2 1 627301ATB 
+  672900250 트리손키트2그람주_(세프트리악손나트륨수화물, 2g/1키트) ceftriaxone sodium hydrate 1 1키트 2 1 128807BIJ 
+  680900180 릭시아나정30밀리그램(에독사반토실산염수화물)_(40.41mg/1정) edoxaban tosylate hydrate (as edoxaban) 1 1정 1 1 643602ATB 
+  694003970 포시다파정10밀리그램(다파글리플로진프로판디올수화물)_(12.3mg/1정) dapagliflozin propanediol hydrate (as dapagliflozin) 1 1정 1 1 527302ATB 
+ 20250705 073100240 조코정20밀리그램(심바스타틴)_(20mg/1정) simvastatin 1 1정 1 1 227801ATB 
+  640001071 이노엔0.9%생리식염주사액_(0.9g/100mL) sodium chloride(0.9%) 1 100mL/백 6 1 228711BIJ 
+  641600390 다이아벡스정500밀리그램(메트포르민염산염)_(0.5g/1정) metformin hydrochloride 1 1정 2 1 191502ATB 
+  641607630 펙수클루정40밀리그램(펙수프라잔염산염)_(40mg/1정) fexuprazan hydrochloride 1 1정 1 1 704701ATB 
+  642202290 파자임-95밀리그람이중정 pancreatin (장용부)포함 복합제(3성분) 1 1정 2 1 275000ATB 
+  642401621 펜브렉스주500mg(암피실린나트륨)_(0.5g/1병) ampicillin sodium 4 1병 6 1 108603BIJ 
+  643308800 리보트릴정(클로나제팜)_(0.5mg/1정) clonazepam 0.5 1정 1 1 136401ATB 
+  643903710 가벨린정25밀리그램(프레가발린)_(25mg/1정) pregabalin 1 1정 2 1 480405ATB 
+  644100481 에스로반연고(무피로신)_(0.2g/10g) mupirocin 1 10g/개 1 1 197631COM 
+  652104900 한독바클로펜정10밀리그램_(10mg/1정) baclofen 0.5 1정 1 1 113501ATB 
+  652105050 테넬리아정20밀리그램(테네리글립틴브롬화수소산염수화물)_(31mg/1정) teneligliptin hydrobromide hydrate(as teneligliptin)  0.5 1정 2 1 627301ATB 
+  672900250 트리손키트2그람주_(세프트리악손나트륨수화물, 2g/1키트) ceftriaxone sodium hydrate 1 1키트 2 1 128807BIJ 
+  680900180 릭시아나정30밀리그램(에독사반토실산염수화물)_(40.41mg/1정) edoxaban tosylate hydrate (as edoxaban) 1 1정 1 1 643602ATB 
+  694003970 포시다파정10밀리그램(다파글리플로진프로판디올수화물)_(12.3mg/1정) dapagliflozin propanediol hydrate (as dapagliflozin) 1 1정 1 1 527302ATB 
+ 20250704 073100240 조코정20밀리그램(심바스타틴)_(20mg/1정) simvastatin 1 1정 1 1 227801ATB 
+  640001071 이노엔0.9%생리식염주사액_(0.9g/100mL) sodium chloride(0.9%) 1 100mL/백 6 1 228711BIJ 
+  641600390 다이아벡스정500밀리그램(메트포르민염산염)_(0.5g/1정) metformin hydrochloride 1 1정 2 1 191502ATB 
+  641607630 펙수클루정40밀리그램(펙수프라잔염산염)_(40mg/1정) fexuprazan hydrochloride 1 1정 1 1 704701ATB 
+  642202290 파자임-95밀리그람이중정 pancreatin (장용부)포함 복합제(3성분) 1 1정 1 1 275000ATB 
+  642401621 펜브렉스주500mg(암피실린나트륨)_(0.5g/1병) ampicillin sodium 4 1병 6 1 108603BIJ 
+  643308800 리보트릴정(클로나제팜)_(0.5mg/1정) clonazepam 0.5 1정 1 1 136401ATB 
+  643903710 가벨린정25밀리그램(프레가발린)_(25mg/1정) pregabalin 1 1정 2 1 480405ATB 
+  644100481 에스로반연고(무피로신)_(0.2g/10g) mupirocin 1 10g/개 1 1 197631COM 
+  652104900 한독바클로펜정10밀리그램_(10mg/1정) baclofen 0.5 1정 1 1 113501ATB 
+  652105050 테넬리아정20밀리그램(테네리글립틴브롬화수소산염수화물)_(31mg/1정) teneligliptin hydrobromide hydrate(as teneligliptin)  0.5 1정 2 1 627301ATB 
+  672900250 트리손키트2그람주_(세프트리악손나트륨수화물, 2g/1키트) ceftriaxone sodium hydrate 1 1키트 2 1 128807BIJ 
+  680900180 릭시아나정30밀리그램(에독사반토실산염수화물)_(40.41mg/1정) edoxaban tosylate hydrate (as edoxaban) 1 1정 1 1 643602ATB 
+  694003970 포시다파정10밀리그램(다파글리플로진프로판디올수화물)_(12.3mg/1정) dapagliflozin propanediol hydrate (as dapagliflozin) 1 1정 1 1 527302ATB 
+ 20250703 073100240 조코정20밀리그램(심바스타틴)_(20mg/1정) simvastatin 1 1정 1 1 227801ATB 
+  640001071 이노엔0.9%생리식염주사액_(0.9g/100mL) sodium chloride(0.9%) 1 100mL/백 6 1 228711BIJ 
+  641600390 다이아벡스정500밀리그램(메트포르민염산염)_(0.5g/1정) metformin hydrochloride 1 1정 2 1 191502ATB 
+  641607630 펙수클루정40밀리그램(펙수프라잔염산염)_(40mg/1정) fexuprazan hydrochloride 1 1정 1 1 704701ATB 
+  642202290 파자임-95밀리그람이중정 pancreatin (장용부)포함 복합제(3성분) 1 1정 1 1 275000ATB 
+  642401621 펜브렉스주500mg(암피실린나트륨)_(0.5g/1병) ampicillin sodium 4 1병 6 1 108603BIJ 
+  643308800 리보트릴정(클로나제팜)_(0.5mg/1정) clonazepam 0.5 1정 1 1 136401ATB 
+  643903710 가벨린정25밀리그램(프레가발린)_(25mg/1정) pregabalin 1 1정 2 1 480405ATB 
+  644100481 에스로반연고(무피로신)_(0.2g/10g) mupirocin 1 10g/개 1 1 197631COM 
+  652104900 한독바클로펜정10밀리그램_(10mg/1정) baclofen 0.5 1정 1 1 113501ATB 
+  652105050 테넬리아정20밀리그램(테네리글립틴브롬화수소산염수화물)_(31mg/1정) teneligliptin hydrobromide hydrate(as teneligliptin)  0.5 1정 2 1 627301ATB 
+  672900250 트리손키트2그람주_(세프트리악손나트륨수화물, 2g/1키트) ceftriaxone sodium hydrate 1 1키트 2 1 128807BIJ 
+  680900180 릭시아나정30밀리그램(에독사반토실산염수화물)_(40.41mg/1정) edoxaban tosylate hydrate (as edoxaban) 1 1정 1 1 643602ATB 
+  694003970 포시다파정10밀리그램(다파글리플로진프로판디올수화물)_(12.3mg/1정) dapagliflozin propanediol hydrate (as dapagliflozin) 1 1정 1 1 527302ATB 
+ 20250702 642202290 파자임-95밀리그람이중정 pancreatin (장용부)포함 복합제(3성분) 1 1정 1 1 275000ATB 
+ 20250701 644100481 에스로반연고(무피로신)_(0.2g/10g) mupirocin 1 10g/개 1 1 197631COM 
+ 20250630 073100240 조코정20밀리그램(심바스타틴)_(20mg/1정) simvastatin 1 1정 1 1 227801ATB 
+  640001071 이노엔0.9%생리식염주사액_(0.9g/100mL) sodium chloride(0.9%) 1 100mL/백 6 1 228711BIJ 
+  641600390 다이아벡스정500밀리그램(메트포르민염산염)_(0.5g/1정) metformin hydrochloride 1 1정 2 1 191502ATB 
+  641607630 펙수클루정40밀리그램(펙수프라잔염산염)_(40mg/1정) fexuprazan hydrochloride 1 1정 1 1 704701ATB 
+  642401621 펜브렉스주500mg(암피실린나트륨)_(0.5g/1병) ampicillin sodium 4 1병 6 1 108603BIJ 
+  643308800 리보트릴정(클로나제팜)_(0.5mg/1정) clonazepam 0.5 1정 1 1 136401ATB 
+  643903710 가벨린정25밀리그램(프레가발린)_(25mg/1정) pregabalin 1 1정 2 1 480405ATB 
+  652101250 코다론정(아미오다론염산염)_(0.2g/1정) amiodarone hydrochloride 0.5 1정 1 1 107401ATB 
+  652104900 한독바클로펜정10밀리그램_(10mg/1정) baclofen 0.5 1정 1 1 113501ATB 
+  652105050 테넬리아정20밀리그램(테네리글립틴브롬화수소산염수화물)_(31mg/1정) teneligliptin hydrobromide hydrate(as teneligliptin)  0.5 1정 2 1 627301ATB 
+  672900250 트리손키트2그람주_(세프트리악손나트륨수화물, 2g/1키트) ceftriaxone sodium hydrate 1 1키트 2 1 128807BIJ 
+  680900180 릭시아나정30밀리그램(에독사반토실산염수화물)_(40.41mg/1정) edoxaban tosylate hydrate (as edoxaban) 1 1정 1 1 643602ATB 
+  694003970 포시다파정10밀리그램(다파글리플로진프로판디올수화물)_(12.3mg/1정) dapagliflozin propanediol hydrate (as dapagliflozin) 1 1정 1 1 527302ATB 
+ 20250629 073100240 조코정20밀리그램(심바스타틴)_(20mg/1정) simvastatin 1 1정 1 1 227801ATB 
+  640001071 이노엔0.9%생리식염주사액_(0.9g/100mL) sodium chloride(0.9%) 1 100mL/백 6 1 228711BIJ 
+  641600390 다이아벡스정500밀리그램(메트포르민염산염)_(0.5g/1정) metformin hydrochloride 1 1정 2 1 191502ATB 
+  641607630 펙수클루정40밀리그램(펙수프라잔염산염)_(40mg/1정) fexuprazan hydrochloride 1 1정 1 1 704701ATB 
+  642401621 펜브렉스주500mg(암피실린나트륨)_(0.5g/1병) ampicillin sodium 4 1병 6 1 108603BIJ 
+  643308800 리보트릴정(클로나제팜)_(0.5mg/1정) clonazepam 0.5 1정 1 1 136401ATB 
+  643903710 가벨린정25밀리그램(프레가발린)_(25mg/1정) pregabalin 1 1정 2 1 480405ATB 
+  652101250 코다론정(아미오다론염산염)_(0.2g/1정) amiodarone hydrochloride 0.5 1정 1 1 107401ATB 

@@ -1,0 +1,30 @@
+{
+  "excluded_drugs": [
+    {
+      "keyword": "포도당",
+      "약품명": true,
+      "성분명": false,
+      "성분코드": false
+    },
+    {
+      "keyword": "아리",
+      "약품명": true,
+      "성분명": false,
+      "성분코드": false
+    },
+    {
+      "keyword": "코푸",
+      "약품명": true,
+      "성분명": false,
+      "성분코드": false
+    },
+    {
+      "keyword": "주사액",
+      "약품명": true,
+      "성분명": false,
+      "성분코드": false
+    }
+  ],
+  "font_size": 15,
+  "theme_mode": "light"
+}
