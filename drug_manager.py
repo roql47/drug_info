@@ -13,6 +13,11 @@ from collections import defaultdict
 import json
 import os
 import re
+import threading
+import time
+from google import genai
+from dotenv import load_dotenv
+import xml.etree.ElementTree as ET
 
 
 class DrugParser:
@@ -218,6 +223,126 @@ class DrugParser:
         return result
 
 
+class GeminiDrugInfo:
+    """Gemini API를 사용한 약물 정보 조회 클래스"""
+    
+    def __init__(self):
+        """Gemini API 초기화"""
+        # 환경변수 로드
+        load_dotenv()
+        api_key = os.getenv('GEMINI_API_KEY')
+        
+        if not api_key:
+            raise ValueError("GEMINI_API_KEY가 .env 파일에 설정되지 않았습니다.")
+        
+        # Gemini API 클라이언트 생성
+        os.environ['GOOGLE_API_KEY'] = api_key
+        self.client = genai.Client(api_key=api_key)
+    
+    def get_drug_efficacy(self, drug_name, ingredient_name, content):
+        """약물의 효능/효과를 XML 형식으로 가져오기
+        
+        Args:
+            drug_name: 약품명
+            ingredient_name: 성분명
+            content: 함량
+            
+        Returns:
+            dict: {'efficacy_xml': XML 문자열, 'error': 에러 메시지}
+        """
+        result = {
+            'efficacy_xml': '',
+            'error': None
+        }
+        
+        try:
+            # 프롬프트 생성
+            prompt = f"""약품명: {drug_name}
+성분명: {ingredient_name}
+함량: {content}
+
+위 약물의 효능/효과를 정확하게 조사하여 아래 XML 형식으로 작성해주세요.
+각 효능/효과는 번호를 포함하여 ARTICLE 태그의 title 속성에 작성합니다.
+
+<DOC title="효능효과" type="EE">
+<SECTION title="">
+<ARTICLE title="1. 첫 번째 효능효과"/>
+<ARTICLE title="2. 두 번째 효능효과"/>
+<ARTICLE title="3. 세 번째 효능효과"/>
+</SECTION>
+</DOC>
+
+주의사항:
+1. 실제 의약품 정보를 기반으로 정확하게 작성해주세요.
+2. 효능효과가 하나만 있어도 괜찮습니다.
+3. XML 형식을 정확히 지켜주세요.
+4. ARTICLE 태그는 자체 닫는 태그로 작성해주세요 (/>).
+5. 다른 설명 없이 XML만 출력해주세요."""
+
+            # Gemini API 호출
+            response = self.client.models.generate_content(
+                model="gemini-2.5-flash-lite",
+                contents=prompt
+            )
+            
+            if response and response.text:
+                xml_text = response.text.strip()
+                
+                # XML 태그만 추출 (코드 블록이나 다른 텍스트 제거)
+                if '```' in xml_text:
+                    # 코드 블록에서 추출
+                    xml_match = re.search(r'```(?:xml)?\s*(.*?)\s*```', xml_text, re.DOTALL)
+                    if xml_match:
+                        xml_text = xml_match.group(1).strip()
+                
+                # XML 유효성 검증
+                try:
+                    ET.fromstring(xml_text)
+                    result['efficacy_xml'] = xml_text
+                except ET.ParseError:
+                    result['error'] = 'XML 형식 파싱 오류가 발생했습니다.'
+                    result['efficacy_xml'] = xml_text  # 원본도 함께 반환
+            else:
+                result['error'] = 'API 응답이 비어있습니다.'
+                
+        except Exception as e:
+            result['error'] = f'Gemini API 호출 오류: {str(e)}'
+        
+        return result
+    
+    def parse_efficacy_xml(self, xml_text):
+        """효능/효과 XML을 파싱하여 보기 좋은 텍스트로 변환
+        
+        Args:
+            xml_text: XML 문자열
+            
+        Returns:
+            str: 포맷된 텍스트
+        """
+        try:
+            root = ET.fromstring(xml_text)
+            
+            result_text = ""
+            
+            # DOC 제목
+            doc_title = root.get('title', '효능효과')
+            result_text += f"[{doc_title}]\n\n"
+            
+            # SECTION 내의 ARTICLE들 추출
+            for section in root.findall('.//SECTION'):
+                for article in section.findall('ARTICLE'):
+                    title = article.get('title', '')
+                    if title:
+                        result_text += f"{title}\n"
+            
+            return result_text.strip()
+            
+        except ET.ParseError as e:
+            return f"XML 파싱 오류: {str(e)}\n\n원본:\n{xml_text}"
+        except Exception as e:
+            return f"오류 발생: {str(e)}\n\n원본:\n{xml_text}"
+
+
 class DrugManagerGUI:
     """약물 관리 GUI 클래스"""
     
@@ -227,6 +352,14 @@ class DrugManagerGUI:
         self.root.geometry("1500x900")
         
         self.parser = DrugParser()
+        
+        # Gemini API 인스턴스 (에러 시 None)
+        try:
+            self.gemini_api = GeminiDrugInfo()
+        except Exception as e:
+            self.gemini_api = None
+            print(f"Gemini API 초기화 실패: {e}")
+        
         # 제외할 약품 목록: [{"keyword": "...", "약품명": T/F, "성분명": T/F, "성분코드": T/F}]
         self.excluded_drugs = []
         self.settings_file = "drug_settings.json"
@@ -533,8 +666,26 @@ class DrugManagerGUI:
         self.long_term_tree.bind('<Control-c>', copy_long_term_selection)
         self.long_term_tree.bind('<Control-C>', copy_long_term_selection)
         
+        # 상세정보 보기 함수
+        def show_long_term_details():
+            """선택된 약물의 상세정보 표시"""
+            selection = self.long_term_tree.selection()
+            if not selection:
+                messagebox.showwarning("경고", "약물을 선택해주세요.")
+                return
+            
+            # 첫 번째 선택 항목의 데이터 가져오기
+            item = selection[0]
+            values = self.long_term_tree.item(item)['values']
+            drug_name = values[0]  # 약품명
+            
+            # 상세정보 창 표시
+            self.show_drug_details(drug_name, from_table='long_term')
+        
         # 우클릭 메뉴
         long_term_menu = tk.Menu(self.long_term_tree, tearoff=0, bg=self.colors['card_bg'], fg=self.colors['text'])
+        long_term_menu.add_command(label="상세정보 보기", command=show_long_term_details)
+        long_term_menu.add_separator()
         long_term_menu.add_command(label="복사 (Ctrl+C)", command=copy_long_term_selection)
         
         def show_long_term_menu(event):
@@ -636,8 +787,26 @@ class DrugManagerGUI:
         self.recent_tree.bind('<Control-c>', copy_recent_selection)
         self.recent_tree.bind('<Control-C>', copy_recent_selection)
         
+        # 상세정보 보기 함수
+        def show_recent_details():
+            """선택된 약물의 상세정보 표시"""
+            selection = self.recent_tree.selection()
+            if not selection:
+                messagebox.showwarning("경고", "약물을 선택해주세요.")
+                return
+            
+            # 첫 번째 선택 항목의 데이터 가져오기
+            item = selection[0]
+            values = self.recent_tree.item(item)['values']
+            drug_name = values[0]  # 약품명
+            
+            # 상세정보 창 표시
+            self.show_drug_details(drug_name, from_table='recent')
+        
         # 우클릭 메뉴
         recent_menu = tk.Menu(self.recent_tree, tearoff=0, bg=self.colors['card_bg'], fg=self.colors['text'])
+        recent_menu.add_command(label="상세정보 보기", command=show_recent_details)
+        recent_menu.add_separator()
         recent_menu.add_command(label="복사 (Ctrl+C)", command=copy_recent_selection)
         
         def show_recent_menu(event):
@@ -1409,6 +1578,267 @@ class DrugManagerGUI:
             text_color=button_text_color
         )
         cancel_btn.pack(side="left", padx=5)
+    
+    def show_drug_details(self, drug_name, from_table='long_term'):
+        """약물 상세정보 창 표시"""
+        # 상세정보 창 생성
+        detail_window = ctk.CTkToplevel(self.root)
+        detail_window.title(f"{drug_name} - 상세정보")
+        detail_window.geometry("900x800")
+        detail_window.transient(self.root)
+        detail_window.configure(fg_color=self.colors['card_bg'])
+        
+        # 메인 스크롤 프레임
+        main_frame = ctk.CTkScrollableFrame(
+            detail_window,
+            fg_color=self.colors['card_bg'],
+            corner_radius=0
+        )
+        main_frame.pack(fill="both", expand=True, padx=15, pady=15)
+        
+        # ===== 1. 기본 정보 섹션 =====
+        basic_frame = ctk.CTkFrame(main_frame, fg_color=self.colors['background'], corner_radius=0)
+        basic_frame.pack(fill="x", pady=(0, 15))
+        
+        # 제목
+        title_label = ctk.CTkLabel(
+            basic_frame,
+            text="📋 기본 정보",
+            font=ctk.CTkFont(family="맑은 고딕", size=16, weight="bold"),
+            text_color=self.colors['text'],
+            anchor="w"
+        )
+        title_label.pack(padx=15, pady=(15, 10), anchor="w")
+        
+        # 약품명으로 원본 데이터 찾기
+        drug_data_list = []
+        for drug in self.parser.raw_data:
+            if drug['약품명'] == drug_name:
+                drug_data_list.append(drug)
+        
+        if drug_data_list:
+            latest_drug = drug_data_list[-1]  # 가장 최근 데이터
+            
+            # 정보 표시
+            info_text = f"""약품명: {latest_drug['약품명']}
+성분명: {latest_drug['성분명']}
+성분코드: {latest_drug['성분코드'] if latest_drug['성분코드'] else '정보 없음'}
+함량: {latest_drug['함량']}
+투약량: {latest_drug['투약량']}
+횟수: {latest_drug['횟수']}"""
+            
+            info_textbox = ctk.CTkTextbox(
+                basic_frame,
+                font=ctk.CTkFont(family="맑은 고딕", size=13),
+                text_color=self.colors['text'],
+                fg_color=self.colors['background'],
+                height=120,
+                wrap="none"
+            )
+            info_textbox.pack(padx=15, pady=(0, 15), fill="x")
+            info_textbox.insert("1.0", info_text)
+            info_textbox.configure(state="disabled")  # 읽기 전용
+        
+        # ===== 2. 조제 내역 섹션 =====
+        history_frame = ctk.CTkFrame(main_frame, fg_color=self.colors['background'], corner_radius=0)
+        history_frame.pack(fill="x", pady=(0, 15))
+        
+        history_title = ctk.CTkLabel(
+            history_frame,
+            text="📅 조제 내역",
+            font=ctk.CTkFont(family="맑은 고딕", size=16, weight="bold"),
+            text_color=self.colors['text'],
+            anchor="w"
+        )
+        history_title.pack(padx=15, pady=(15, 10), anchor="w")
+        
+        # 조제 내역 테이블
+        if drug_data_list:
+            # 날짜 기준 정렬 (최신순)
+            drug_data_list.sort(key=lambda x: x['조제일자'], reverse=True)
+            
+            history_text = "조제일자          투약량    함량       횟수    일수\n"
+            history_text += "=" * 60 + "\n"
+            for drug in drug_data_list:
+                date_str = drug['조제일자'].strftime('%Y-%m-%d')
+                history_text += f"{date_str}    {drug['투약량']:8s}  {drug['함량']:8s}  {drug['횟수']:6s}  {drug['일수']:3d}일\n"
+            
+            # 통계 정보
+            total_count = len(drug_data_list)
+            total_days = sum(d['일수'] for d in drug_data_list)
+            first_date = min(d['조제일자'] for d in drug_data_list).strftime('%Y-%m-%d')
+            last_date = max(d['조제일자'] for d in drug_data_list).strftime('%Y-%m-%d')
+            
+            history_text += "\n" + "=" * 60 + "\n"
+            history_text += f"총 조제 횟수: {total_count}회\n"
+            history_text += f"총 조제일수: {total_days}일\n"
+            history_text += f"처방 기간: {first_date} ~ {last_date}"
+            
+            # 텍스트박스로 변경 (드래그 가능하도록)
+            history_textbox = ctk.CTkTextbox(
+                history_frame,
+                font=ctk.CTkFont(family="맑은 고딕", size=12),
+                text_color=self.colors['text'],
+                fg_color=self.colors['background'],
+                height=200,
+                wrap="none"
+            )
+            history_textbox.pack(padx=15, pady=(0, 15), fill="both", expand=True)
+            history_textbox.insert("1.0", history_text)
+            history_textbox.configure(state="disabled")  # 읽기 전용
+        
+        # ===== 3. 약물 상세정보 섹션 (Gemini API) =====
+        api_frame = ctk.CTkFrame(main_frame, fg_color=self.colors['background'], corner_radius=0)
+        api_frame.pack(fill="both", expand=True, pady=(0, 15))
+        
+        api_title = ctk.CTkLabel(
+            api_frame,
+            text="💊 약물 상세정보 (효능/효과)",
+            font=ctk.CTkFont(family="맑은 고딕", size=16, weight="bold"),
+            text_color=self.colors['text'],
+            anchor="w"
+        )
+        api_title.pack(padx=15, pady=(15, 10), anchor="w")
+        
+        # 로딩 메시지
+        loading_label = ctk.CTkLabel(
+            api_frame,
+            text="⏳ Gemini API로 약물 정보를 가져오는 중...\n(최대 10초 소요)",
+            font=ctk.CTkFont(family="맑은 고딕", size=13),
+            text_color=self.colors['text_secondary'],
+            anchor="w",
+            justify="left"
+        )
+        loading_label.pack(padx=15, pady=(0, 15), anchor="w")
+        
+        # API 결과를 표시할 텍스트박스
+        result_textbox = ctk.CTkTextbox(
+            api_frame,
+            font=ctk.CTkFont(family="맑은 고딕", size=12),
+            text_color=self.colors['text'],
+            fg_color=self.colors['background'],
+            height=300,
+            wrap="word"
+        )
+        result_textbox.pack(padx=15, pady=(0, 15), fill="both", expand=True)
+        
+        # XML 원본을 표시할 텍스트박스
+        xml_label = ctk.CTkLabel(
+            api_frame,
+            text="📄 XML 원본",
+            font=ctk.CTkFont(family="맑은 고딕", size=14, weight="bold"),
+            text_color=self.colors['text_secondary'],
+            anchor="w"
+        )
+        xml_label.pack(padx=15, pady=(10, 5), anchor="w")
+        
+        xml_textbox = ctk.CTkTextbox(
+            api_frame,
+            font=ctk.CTkFont(family="맑은 고딕", size=11),
+            text_color=self.colors['text_secondary'],
+            fg_color=self.colors['background'],
+            height=150,
+            wrap="word"
+        )
+        xml_textbox.pack(padx=15, pady=(0, 15), fill="both", expand=True)
+        
+        # 닫기 버튼
+        button_frame = ctk.CTkFrame(detail_window, fg_color="transparent")
+        button_frame.pack(pady=(0, 15))
+        
+        button_text_color = "#ffffff" if self.theme_mode == "dark" else "#000000"
+        
+        close_btn = ctk.CTkButton(
+            button_frame,
+            text="닫기",
+            command=detail_window.destroy,
+            width=120,
+            height=36,
+            font=ctk.CTkFont(family="맑은 고딕", size=13),
+            corner_radius=0,
+            fg_color=self.colors['primary'],
+            hover_color=self.colors['primary_hover'],
+            text_color=button_text_color
+        )
+        close_btn.pack()
+        
+        # 백그라운드에서 Gemini API 호출
+        def fetch_and_display():
+            try:
+                # Gemini API가 초기화되지 않은 경우
+                if not self.gemini_api:
+                    def show_no_api():
+                        loading_label.configure(text="")
+                        result_textbox.configure(state="normal")
+                        result_textbox.delete("1.0", "end")
+                        result_textbox.insert("1.0", "❌ Gemini API가 초기화되지 않았습니다.\n\n.env 파일에 GEMINI_API_KEY를 설정해주세요.")
+                        result_textbox.configure(text_color=self.colors['text_secondary'], state="disabled")
+                    self.root.after(0, show_no_api)
+                    return
+                
+                # 약품 정보 가져오기
+                if drug_data_list:
+                    latest_drug = drug_data_list[-1]
+                    ingredient_name = latest_drug['성분명']
+                    content = latest_drug['함량']
+                else:
+                    ingredient_name = "정보 없음"
+                    content = "정보 없음"
+                
+                # Gemini API 호출
+                result = self.gemini_api.get_drug_efficacy(drug_name, ingredient_name, content)
+                
+                # UI 업데이트는 메인 스레드에서
+                def update_ui():
+                    loading_label.configure(text="")
+                    
+                    result_textbox.configure(state="normal")
+                    result_textbox.delete("1.0", "end")
+                    
+                    xml_textbox.configure(state="normal")
+                    xml_textbox.delete("1.0", "end")
+                    
+                    if result['error']:
+                        error_text = f"❌ {result['error']}\n\n"
+                        error_text += "Gemini API에서 정보를 가져올 수 없습니다.\n"
+                        error_text += "나중에 다시 시도해주세요."
+                        result_textbox.insert("1.0", error_text)
+                        result_textbox.configure(text_color=self.colors['text_secondary'])
+                        
+                        # 에러가 있어도 XML이 있으면 표시
+                        if result['efficacy_xml']:
+                            xml_textbox.insert("1.0", result['efficacy_xml'])
+                    else:
+                        # XML 파싱하여 보기 좋게 표시
+                        if result['efficacy_xml']:
+                            parsed_text = self.gemini_api.parse_efficacy_xml(result['efficacy_xml'])
+                            result_textbox.insert("1.0", parsed_text)
+                            result_textbox.configure(text_color=self.colors['text'])
+                            
+                            # XML 원본 표시
+                            xml_textbox.insert("1.0", result['efficacy_xml'])
+                        else:
+                            result_textbox.insert("1.0", "ℹ️ 효능/효과 정보를 찾을 수 없습니다.")
+                            result_textbox.configure(text_color=self.colors['text_secondary'])
+                    
+                    result_textbox.configure(state="disabled")
+                    xml_textbox.configure(state="disabled")
+                
+                # 메인 스레드에서 UI 업데이트
+                self.root.after(0, update_ui)
+                
+            except Exception as e:
+                def show_error():
+                    loading_label.configure(text="")
+                    result_textbox.configure(state="normal")
+                    result_textbox.delete("1.0", "end")
+                    result_textbox.insert("1.0", f"❌ 오류 발생: {str(e)}")
+                    result_textbox.configure(text_color=self.colors['text_secondary'], state="disabled")
+                self.root.after(0, show_error)
+        
+        # API 호출 스레드 시작
+        api_thread = threading.Thread(target=fetch_and_display, daemon=True)
+        api_thread.start()
 
 
 def main():
